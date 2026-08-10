@@ -75,6 +75,8 @@ def seed():
 
         # ── Users ──────────────────────────────────────────────────────────────
         print("Seeding users...")
+        # Use a fixed UUID for admin to match DEMO_ADMIN_USER in api/auth/rbac.py
+        DEMO_ADMIN_UUID = "00000000-0000-0000-0000-000000000001"
         users_data = [
             ("admin@company.com", "Alex Administrator", "admin", "IT"),
             ("sarah.manager@company.com", "Sarah Johnson", "manager", "HR"),
@@ -89,7 +91,7 @@ def seed():
         ]
         user_map = {}
         for email, name, role_name, dept in users_data:
-            uid = str(uuid.uuid4())
+            uid = DEMO_ADMIN_UUID if email == "admin@company.com" else str(uuid.uuid4())
             cur.execute(
                 """
                 INSERT INTO users (id, email, name, role_id, department)

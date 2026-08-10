@@ -26,3 +26,12 @@ Thumbs.db
 # Logs
 *.log
 /tmp/
+
+# Demo video artifacts
+*.mp4
+*.webm
+test-results/
+
+# Root-level node artifacts (Playwright)
+/package.json
+/package-lock.json

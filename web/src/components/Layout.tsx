@@ -157,9 +157,15 @@ export default function Layout() {
           </div>
         </header>
 
-        {/* Page content */}
+        {/* Page content - only render child routes after auth check completes */}
         <main className="flex-1 overflow-y-auto p-6">
-          <Outlet />
+          {checking ? (
+            <div className="flex items-center justify-center h-64">
+              <div className="text-gray-400 text-sm">Loading...</div>
+            </div>
+          ) : (
+            <Outlet />
+          )}
         </main>
       </div>
     </div>
