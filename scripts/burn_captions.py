@@ -39,9 +39,9 @@ def parse_srt(path: str):
 
 
 def main():
-    video_path = "demo_raw.mp4"
+    video_path = "multi-agent-automation-demo-raw.mp4"
     srt_path = "tests/demo-captions.srt"
-    output_path = "demo_with_captions.mp4"
+    output_path = "multi-agent-automation-demo-with-captions.mp4"
 
     print(f"Loading video: {video_path}")
     video = VideoFileClip(video_path)

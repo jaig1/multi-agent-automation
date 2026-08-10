@@ -16,8 +16,8 @@ from openai import OpenAI
 
 # ── Config ────────────────────────────────────────────────────────────────────
 
-VIDEO_INPUT = "demo_with_captions.mp4"
-VIDEO_OUTPUT = "demo_final.mp4"
+VIDEO_INPUT = "multi-agent-automation-demo-with-captions.mp4"
+VIDEO_OUTPUT = "multi-agent-automation-demo-final.mp4"
 SRT_PATH = "tests/demo-captions.srt"
 TTS_VOICE = "onyx"  # Options: alloy, echo, fable, onyx, nova, shimmer
 TTS_MODEL = "tts-1-hd"
